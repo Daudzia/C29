@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>
+            Async/Await Functions In JS
+        </title>
+    </head>
+    <body>
+        <h2>JS Async/Await</h2>
+        <h1 id="demo"></h1>
+        <script>
+            async function add(a,b){
+                let response = await a+b;
+                display(response);
+            }
+            function display(some){
+                document.getElementById("demo").innerHTML=some;
+            }
+            add (50,68);
+        </script>
+    </body>
+</html>

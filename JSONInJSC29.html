@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <title>
+            JSON in JS
+        </title>
+    </head>
+    <body>
+        <h2>Convert a JS object into JSON srtring,and send it to the server.</h2>
+        <p id="result"></p>
+        <script>
+            var myOBJ = {name: "Riya" ,age:12 ,grade:7};
+            var myJSON= JSON.stringify(myOBJ);
+            var newOBJ= JSON.parse(myJSON);
+            document.getElementById("result").innerHTML=newOBJ.name
+        </script>
+    </body>
+</html>
